@@ -52,7 +52,7 @@ Un restaurante pequeño paga varias herramientas que no se hablan entre sí: una
 <p align="center">
   <img src="assets/recorrido.gif" alt="Recorrido por Reserva360" width="92%">
   <br>
-  <sub>Recorrido de medio minuto. <a href="assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
+  <sub>Recorrido de medio minuto. <a href="https://miguellcruzz.github.io/Escaparate-Reserva360/assets/recorrido.mp4">Ver el vídeo en alta calidad</a>.</sub>
 </p>
 
 > [!NOTE]
